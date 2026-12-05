@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AcessaMogi" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.AcessaMogi.Starting" parent="Theme.AcessaMogi">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>

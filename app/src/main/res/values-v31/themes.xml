@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AcessaMogi.Starting" parent="Theme.AcessaMogi">
+        <item name="android:windowBackground">@color/branding_blue</item>
+        <item name="android:windowSplashScreenBackground">@color/branding_blue</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_brand</item>
+    </style>
+</resources>
